@@ -2,3 +2,5 @@ _site
 .sass-cache
 Gemfile.lock
 *.gem
+config.bat
+node_modules
